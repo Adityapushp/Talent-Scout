@@ -1,0 +1,214 @@
+{
+  "summary": "The market for Software Engineer roles in Texas shows steady engagement with 144 relevant postings found out of 192 fetched. Compensation data indicates a median salary of 135,000 USD per year among the 19 disclosed listings.",
+  "market": {
+    "demand": {
+      "relevant": 144,
+      "fetched": 192,
+      "api_total": 1294
+    },
+    "recency": {
+      "dated": 144,
+      "last_14_days": 103,
+      "last_14_days_pct": 72,
+      "median_age_days": 6
+    },
+    "employers": {
+      "distinct": 87,
+      "top": [
+        [
+          "DataAnnotation",
+          22
+        ],
+        [
+          "Housecall Pro",
+          6
+        ],
+        [
+          "Judge Group, Inc.",
+          5
+        ],
+        [
+          "Revature",
+          5
+        ],
+        [
+          "Jobot",
+          4
+        ]
+      ]
+    },
+    "pay": {
+      "currency": "USD",
+      "period": "year",
+      "disclosed": 19,
+      "disclosed_pct": 13,
+      "p25": 100750,
+      "median": 135000,
+      "p75": 169000
+    },
+    "skills": {
+      "top": [
+        {
+          "skill": "Java",
+          "postings": 18,
+          "pct": 12
+        },
+        {
+          "skill": "React",
+          "postings": 17,
+          "pct": 12
+        },
+        {
+          "skill": "DevOps",
+          "postings": 17,
+          "pct": 12
+        },
+        {
+          "skill": "back-end",
+          "postings": 17,
+          "pct": 12
+        },
+        {
+          "skill": "front-end",
+          "postings": 17,
+          "pct": 12
+        },
+        {
+          "skill": "Machine Learning",
+          "postings": 16,
+          "pct": 11
+        },
+        {
+          "skill": "full-stack",
+          "postings": 16,
+          "pct": 11
+        },
+        {
+          "skill": "Spring Boot",
+          "postings": 15,
+          "pct": 10
+        },
+        {
+          "skill": "Angular",
+          "postings": 13,
+          "pct": 9
+        },
+        {
+          "skill": "TypeScript",
+          "postings": 8,
+          "pct": 6
+        }
+      ]
+    },
+    "confidence": {
+      "demand": "High",
+      "recency": "High",
+      "employers": "High",
+      "pay": "Medium",
+      "skills": "Low"
+    }
+  },
+  "insights": [
+    {
+      "metric": "demand",
+      "finding": "Out of 192 fetched postings, 144 were relevant for the Software Engineer role in Texas.",
+      "confidence": "High",
+      "postings": 144,
+      "evidence": [
+        "https://www.adzuna.com/land/ad/5996272974?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+        "https://www.adzuna.com/land/ad/5996272986?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=D0751045F091DA8EF7357088E0270AE12E888FC6",
+        "https://www.adzuna.com/land/ad/5996272946?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+      ]
+    },
+    {
+      "metric": "recency",
+      "finding": "The median age of postings is 6 days, with 103 postings appearing in the last 14 days.",
+      "confidence": "High",
+      "postings": 144,
+      "evidence": [
+        "https://www.adzuna.com/land/ad/5996272974?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+        "https://www.adzuna.com/land/ad/5996272986?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=D0751045F091DA8EF7357088E0270AE12E888FC6",
+        "https://www.adzuna.com/land/ad/5996272946?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+      ]
+    },
+    {
+      "metric": "employers",
+      "finding": "There are 87 distinct employers hiring, with DataAnnotation leading at 22 postings.",
+      "confidence": "High",
+      "postings": 144,
+      "evidence": [
+        "https://www.adzuna.com/land/ad/5994174524?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=CAE2CDDB0369C860DF862A26C946CDA0719C6672",
+        "https://www.adzuna.com/land/ad/5977898563?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=3766E7B6CF3E2F7A2C82E97D63B4E54230FFF8E1",
+        "https://www.adzuna.com/land/ad/5977900144?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=7B37A4C6FD9A9EDC5C5FBCE69428BACB58131F4E"
+      ]
+    },
+    {
+      "metric": "pay",
+      "finding": "Salaries have a median of 135,000 USD per year, with a 25th percentile of 100,750 USD and a 75th percentile of 169,000 USD based on 19 disclosed positions.",
+      "confidence": "Medium",
+      "postings": 19,
+      "evidence": [
+        "https://www.adzuna.com/land/ad/5996272974?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
+        "https://www.adzuna.com/land/ad/5996272986?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=D0751045F091DA8EF7357088E0270AE12E888FC6",
+        "https://www.adzuna.com/land/ad/5996272946?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=94B383DE8325A9C39CCF333A8B7EE119C0489865"
+      ]
+    },
+    {
+      "metric": "skills",
+      "finding": "Top requested skills include Java, React, DevOps, back-end, and front-end, each appearing in 17 or 18 postings (confidence is low).",
+      "confidence": "Low",
+      "postings": 144,
+      "evidence": [
+        "https://www.adzuna.com/land/ad/5996234281?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F",
+        "https://www.adzuna.com/land/ad/6000488072?se=bLeE8J738RGtX7yeciEipw&utm_medium=api&utm_source=c57f6b5b&v=40E9BD1EAE3B979290E007C69562293A1CB1508A",
+        "https://www.adzuna.com/land/ad/5989978464?se=pr9285738RGSCe0hnxOY1A&utm_medium=api&utm_source=c57f6b5b&v=BAAB51206A9BF5F7153FE11722C883DC0A2DE23D"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Software Engineer",
+    "salary_band": "USD 100,750 to 169,000 per year (19 postings)",
+    "top_skills": [
+      "Java",
+      "React",
+      "DevOps",
+      "back-end",
+      "front-end"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "There are 87 distinct employers hiring the same profile across Texas.",
+  "run_notes": {
+    "request": "Engineer, Texas",
+    "questions_and_answers": [
+      {
+        "questions": [
+          "What type of engineering role are you looking to hire for, such as Software, Civil, or Mechanical?",
+          "Would you like candidates from a specific city in Texas, or statewide?"
+        ],
+        "answers": [
+          "Software",
+          "Texas"
+        ]
+      }
+    ],
+    "postings_fetched": 192,
+    "postings_analysed": 192,
+    "search_plan": {
+      "titles": [
+        "Software Engineer",
+        "Software Developer",
+        "Full Stack Developer",
+        "Applications Engineer"
+      ],
+      "country": "us",
+      "where": "Texas",
+      "max_days_old": 30,
+      "target": 150
+    },
+    "assumptions": [
+      "Searched statewide in Texas for Software Engineer",
+      "Adzuna returns shortened descriptions, so skill shares are likely undercounted."
+    ]
+  }
+}

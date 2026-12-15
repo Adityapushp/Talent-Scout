@@ -1,0 +1,198 @@
+{
+  "summary": "The market for Data Analysts in Bangalore shows active hiring demand with 50 relevant job postings identified out of 153 fetched. Recent activity is strong, with 76% of dated roles posted within the last 14 days.",
+  "market": {
+    "demand": {
+      "relevant": 50,
+      "fetched": 153,
+      "api_total": 130
+    },
+    "recency": {
+      "dated": 50,
+      "last_14_days": 38,
+      "last_14_days_pct": 76,
+      "median_age_days": 9
+    },
+    "employers": {
+      "distinct": 41,
+      "top": [
+        [
+          "Eurofins GSC IT DC",
+          4
+        ],
+        [
+          "TE Connectivity",
+          3
+        ],
+        [
+          "Smiths Detection",
+          2
+        ],
+        [
+          "Target",
+          2
+        ],
+        [
+          "Euromonitor",
+          2
+        ]
+      ]
+    },
+    "pay": {
+      "currency": "INR",
+      "period": "year",
+      "disclosed": 3,
+      "disclosed_pct": 6
+    },
+    "skills": {
+      "top": [
+        {
+          "skill": "Business Intelligence",
+          "postings": 5,
+          "pct": 10
+        },
+        {
+          "skill": "SQL",
+          "postings": 4,
+          "pct": 8
+        },
+        {
+          "skill": "analytics",
+          "postings": 4,
+          "pct": 8
+        },
+        {
+          "skill": "Power BI",
+          "postings": 3,
+          "pct": 6
+        },
+        {
+          "skill": "AI",
+          "postings": 3,
+          "pct": 6
+        },
+        {
+          "skill": "Data Analytics",
+          "postings": 3,
+          "pct": 6
+        },
+        {
+          "skill": "reporting",
+          "postings": 3,
+          "pct": 6
+        },
+        {
+          "skill": "documentation",
+          "postings": 2,
+          "pct": 4
+        },
+        {
+          "skill": "Application Development",
+          "postings": 2,
+          "pct": 4
+        },
+        {
+          "skill": "Intelligent Automation",
+          "postings": 2,
+          "pct": 4
+        }
+      ]
+    },
+    "confidence": {
+      "demand": "High",
+      "recency": "High",
+      "employers": "High",
+      "pay": "Low",
+      "skills": "Low"
+    }
+  },
+  "insights": [
+    {
+      "metric": "demand",
+      "finding": "There are 50 relevant job postings out of 130 total api postings.",
+      "confidence": "High",
+      "postings": 50,
+      "evidence": [
+        "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=c57f6b5b"
+      ]
+    },
+    {
+      "metric": "recency",
+      "finding": "Recency data indicates a median age of 9 days, with 38 postings out of 50 dated roles published in the last 14 days.",
+      "confidence": "High",
+      "postings": 50,
+      "evidence": [
+        "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=c57f6b5b"
+      ]
+    },
+    {
+      "metric": "employers",
+      "finding": "A total of 41 distinct employers are hiring, led by Eurofins GSC IT DC with 4 postings.",
+      "confidence": "High",
+      "postings": 50,
+      "evidence": [
+        "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=c57f6b5b"
+      ]
+    },
+    {
+      "metric": "pay",
+      "finding": "Pay transparency is low, with salary disclosed in only 3 postings, representing 6% of the relevant data.",
+      "confidence": "Low",
+      "postings": 3,
+      "evidence": [
+        "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=c57f6b5b"
+      ]
+    },
+    {
+      "metric": "skills",
+      "finding": "Top requested skills include Business Intelligence appearing in 5 postings, and SQL in 4 postings.",
+      "confidence": "Low",
+      "postings": 50,
+      "evidence": [
+        "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=c57f6b5b",
+        "https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=c57f6b5b"
+      ]
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": "Insufficient salary data",
+    "top_skills": [
+      "Business Intelligence",
+      "SQL",
+      "analytics",
+      "Power BI",
+      "AI"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "There are many distinct employers hiring the same profile in this market.",
+  "run_notes": {
+    "request": "Data Analyst, Bangalore",
+    "questions_and_answers": [],
+    "postings_fetched": 153,
+    "postings_analysed": 153,
+    "search_plan": {
+      "titles": [
+        "Data Analyst",
+        "Business Data Analyst",
+        "MIS Analyst"
+      ],
+      "country": "in",
+      "where": "Bangalore",
+      "max_days_old": 30,
+      "target": 150
+    },
+    "assumptions": [
+      "Adzuna returns shortened descriptions, so skill shares are likely undercounted."
+    ]
+  }
+}
